@@ -11,5 +11,83 @@
   "shot": "showcase/shot.webp",
   "logo": "showcase/logo.svg",
   "plate": "dark",
-  "accent": "#c9973f"
+  "accent": "#c9973f",
+  "ads": [
+    {
+      "id": "sirmahane-kis-2026/fis",
+      "headline": "Fiyatı önceden yazarız",
+      "text": "Balyaj 6.500 TL (orta saç): tonlama, bakım, fön dahil. Fişinizi sitede kendiniz kesin, WhatsApp'tan gönderin. Moda, Kadıköy.",
+      "description": "Sırmahane Saç & Güzellik",
+      "cta": "WhatsApp Mesajı Gönder",
+      "frames": [
+        {
+          "image": "showcase/ads/sirmahane-kis-2026/fis__ana__feed_4x5.webp",
+          "placement": "feed_4x5",
+          "unit": "ana"
+        },
+        {
+          "image": "showcase/ads/sirmahane-kis-2026/fis__ana__story_9x16.webp",
+          "placement": "story_9x16",
+          "unit": "ana"
+        }
+      ]
+    },
+    {
+      "id": "sirmahane-kis-2026/balyaj",
+      "headline": "Balyaj 5.500 TL'den",
+      "text": "Balyaj / röfle 5.500 TL'den; tonlama, bakım ve fön dahil. Önce 15 dakikalık ücretsiz renk danışmanlığı. Moda, Kadıköy.",
+      "description": "Fiyat koltukta değişmez",
+      "cta": "WhatsApp Mesajı Gönder",
+      "frames": [
+        {
+          "image": "showcase/ads/sirmahane-kis-2026/balyaj__ana__feed_4x5.webp",
+          "placement": "feed_4x5",
+          "unit": "ana"
+        },
+        {
+          "image": "showcase/ads/sirmahane-kis-2026/balyaj__ana__story_9x16.webp",
+          "placement": "story_9x16",
+          "unit": "ana"
+        }
+      ]
+    },
+    {
+      "id": "sirmahane-kis-2026/gelin",
+      "headline": "Gelin paketi 14.000 TL",
+      "text": "Gelin saçı ve makyajı 14.000 TL, prova dahil. Düğün sabahı 3 saat; tarihinizi yazın, günü ayıralım. Moda, Kadıköy.",
+      "description": "Prova dahil",
+      "cta": "WhatsApp Mesajı Gönder",
+      "frames": [
+        {
+          "image": "showcase/ads/sirmahane-kis-2026/gelin__ana__feed_4x5.webp",
+          "placement": "feed_4x5",
+          "unit": "ana"
+        },
+        {
+          "image": "showcase/ads/sirmahane-kis-2026/gelin__ana__story_9x16.webp",
+          "placement": "story_9x16",
+          "unit": "ana"
+        }
+      ]
+    },
+    {
+      "id": "sirmahane-kis-2026/fon",
+      "headline": "Bekletirsek fön bizden",
+      "text": "Randevu saatinden sonra 10 dakikadan fazla bekletirsek fönünüz bizden. Fön 450 TL'den, yıkama dahil. Moda, Kadıköy.",
+      "description": "Fön 450 TL'den",
+      "cta": "WhatsApp Mesajı Gönder",
+      "frames": [
+        {
+          "image": "showcase/ads/sirmahane-kis-2026/fon__ana__feed_4x5.webp",
+          "placement": "feed_4x5",
+          "unit": "ana"
+        },
+        {
+          "image": "showcase/ads/sirmahane-kis-2026/fon__ana__story_9x16.webp",
+          "placement": "story_9x16",
+          "unit": "ana"
+        }
+      ]
+    }
+  ]
 }
