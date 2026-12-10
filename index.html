@@ -123,8 +123,20 @@ em{font-style:italic;font-weight:340}
 .card p b{color:var(--bakir)}
 .hint{font-size:13px;color:#7a6a7c;white-space:nowrap}
 
+/* reels */
+.reels{background:var(--ink);color:var(--cream);padding:64px 0 40px}
+.reels .eyebrow{color:var(--sirma-a)}
+.reels h2 em{color:var(--sirma-a)}
+.reels .rail{padding-top:26px}
+.reel{flex:0 0 62vw;max-width:300px;scroll-snap-align:center;position:relative;border-radius:22px;overflow:hidden;aspect-ratio:9/16;background:var(--plum)}
+.reel video{width:100%;height:100%;object-fit:cover;display:block}
+.reel button{all:unset;cursor:pointer;position:absolute;inset:0;display:grid;place-items:center}
+.reel button span{width:68px;height:68px;border-radius:50%;background:rgba(252,248,241,.92);display:grid;place-items:center;transition:opacity .2s}
+.reel.playing button span{opacity:0}
+.reel button svg{width:24px;height:24px;margin-left:4px}
+
 /* gelin */
-.gelin{padding-top:44px;padding-bottom:72px}
+.gelin{padding-top:64px;padding-bottom:72px}
 .gelin .box{background:var(--pudra);border-radius:28px;overflow:hidden;display:grid}
 .gelin .im{aspect-ratio:1/1.05;overflow:hidden}
 .gelin .im img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
@@ -282,6 +294,15 @@ footer .disc{border:1px solid rgba(231,198,132,.4);color:var(--sirma-a);border-r
   </div>
 </section>
 
+<section class="reels" id="reels" hidden>
+  <div class="wrap"><p class="eyebrow">Reels</p><h2 class="rv">Instagram'da <em>böyle görünür.</em></h2></div>
+  <div class="rail">
+    <div class="reel"><video playsinline preload="none" data-poster="showcase/reels/fis.webp" data-src="showcase/reels/fis.mp4"></video><button type="button" aria-label="Filmi oynat: Fiş önce gelir"><span><svg viewBox="0 0 24 24" fill="#1c1220"><path d="M6 4l14 8-14 8z"/></svg></span></button></div>
+    <div class="reel"><video playsinline preload="none" data-poster="showcase/reels/balyaj.webp" data-src="showcase/reels/balyaj.mp4"></video><button type="button" aria-label="Filmi oynat: Balyaj"><span><svg viewBox="0 0 24 24" fill="#1c1220"><path d="M6 4l14 8-14 8z"/></svg></span></button></div>
+    <div class="reel"><video playsinline preload="none" data-poster="showcase/reels/gelin.webp" data-src="showcase/reels/gelin.mp4"></video><button type="button" aria-label="Filmi oynat: Gelin sabahı"><span><svg viewBox="0 0 24 24" fill="#1c1220"><path d="M6 4l14 8-14 8z"/></svg></span></button></div>
+  </div>
+</section>
+
 <section class="gelin wrap">
   <div class="box rv">
     <div class="im"><img loading="lazy" src="assets/topuz.webp" alt="Gelin topuzu, inci tokalarla" width="1000" height="1250"></div>
@@ -360,7 +381,7 @@ footer .disc{border:1px solid rgba(231,198,132,.4);color:var(--sirma-a);border-r
 var D=window.SIRMA,WA='900000000001',len=1,sel={};
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
 function tl(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' TL'}
-function dur(m){var h=Math.floor(m/60),r=m%60;return (h?h+' sa ':'')+(r?r+' dk':'')||'-'}
+function dur(m){var h=Math.floor(m/60),r=m%60;return ((h?h+' sa ':'')+(r?r+' dk':'')).trim()||'-'}
 function price(s){return s.prices.length>1?s.prices[len]:s.prices[0]}
 function wa(text){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(text)}
 // length selector
@@ -405,6 +426,8 @@ try{
   $('#open').innerHTML='<i class="dot'+(on?'':' off')+'"></i>'+nx;
   var tr=$('#hours tr[data-d="'+d+'"]');if(tr)tr.className='today';
 }catch(e){}
+(function(){var i=new Image();i.onload=function(){$$('.reel video').forEach(function(v){v.poster=v.dataset.poster;v.src=v.dataset.src});$('#reels').hidden=false};i.src='showcase/reels/fis.webp'})();
+$$('.reel').forEach(function(r){var v=$('video',r);$('button',r).onclick=function(){if(v.paused){$$('.reel video').forEach(function(o){if(o!==v)o.pause()});v.play()}else v.pause()};v.onplay=function(){r.classList.add('playing')};v.onpause=v.onended=function(){r.classList.remove('playing')}});
 // reveal + thread + bar
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
 $$('.rv,.thread').forEach(function(e){io.observe(e)});
