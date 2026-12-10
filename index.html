@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sırmahane Saç & Güzellik · Moda, Kadıköy</title>
+<meta name="description" content="Sırmahane: fiyatı koltuğa oturmadan yazan kuaför. Saç uzunluğunuzu seçin, fişinizi kendiniz kesin, WhatsApp'tan randevu alın. Konsept çalışma; gerçek bir işletme değildir.">
+<meta name="theme-color" content="#1c1220">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/hero.webp" as="image">
+<style>
+@font-face{font-family:"Fraunces";src:url(assets/fraunces.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(assets/fraunces-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(assets/instrument.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--ink:#1c1220;--plum:#3b2141;--mor:#5a3560;--paper:#f6eee2;--cream:#fcf8f1;--sirma:#c9973f;--sirma-a:#e7c684;--pudra:#e8c9bc;--bakir:#b5562f;--line:rgba(28,18,32,.14);
+--disp:"Fraunces",Georgia,serif;--text:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--pad:20px;--bar:0px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom))}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-weight:380;line-height:1.04;letter-spacing:-.015em;margin:0;font-variation-settings:"opsz" 144}
+h2{font-size:clamp(34px,8.6vw,64px)}
+em{font-style:italic;font-weight:340}
+.num{font-variant-numeric:tabular-nums lining-nums}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--bakir);margin:0 0 14px}
+.band{background:var(--ink);color:var(--sirma-a);font-size:12px;letter-spacing:.04em;text-align:center;padding:7px 12px}
+.band a{text-decoration:underline;text-underline-offset:2px}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:var(--cream);min-height:calc(100svh - 31px);display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
+.hero picture,.hero .ph{position:absolute;inset:0;z-index:-2}
+.hero img.ph{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(28,18,32,.62) 0,rgba(28,18,32,0) 22%,rgba(28,18,32,0) 40%,rgba(28,18,32,.86) 72%,#1c1220 100%)}
+.top{display:flex;align-items:center;justify-content:space-between;padding:16px var(--pad)}
+.top img{height:34px;width:auto}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(252,248,241,.5);color:var(--cream);text-decoration:none;font-weight:600;font-size:15px;backdrop-filter:blur(6px);background:rgba(28,18,32,.25)}
+.hero-body{margin-top:auto;padding:0 var(--pad) 28px}
+.hero h1{font-size:clamp(46px,13.2vw,112px);font-weight:340;max-width:11ch}
+.hero h1 em{color:var(--sirma-a);position:relative;white-space:nowrap}
+.hero h1 svg{position:absolute;left:-2%;bottom:-.2em;width:104%;height:.34em;overflow:visible}
+.thread path{fill:none;stroke:var(--sirma);stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+.js .thread path{stroke-dashoffset:1;transition:stroke-dashoffset 1.6s cubic-bezier(.6,.1,.2,1) .3s}
+.js .thread.on path{stroke-dashoffset:0}
+.hero p{font-size:18px;max-width:34ch;margin:22px 0 22px;color:rgba(252,248,241,.88)}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:999px;font-weight:650;font-size:17px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.btn.gold{background:var(--sirma-a);color:var(--ink)}
+.btn.ghost{border:1px solid rgba(252,248,241,.45);color:var(--cream)}
+.btn.wa{background:#1f8f55;color:#fff}
+.btn.ink{background:var(--ink);color:var(--cream)}
+.btn svg{width:20px;height:20px;flex:none}
+.hero .meta{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px;font-size:13.5px;color:rgba(252,248,241,.7)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#58c98b;margin-right:7px;vertical-align:1px}
+.dot.off{background:#d98a6a}
+
+/* promises */
+.soz{padding-top:64px;padding-bottom:28px}
+.soz ol{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:0}
+.soz li{display:grid;grid-template-columns:54px 1fr;gap:6px 10px;padding:22px 0;border-top:1px solid var(--line)}
+.soz li:last-child{border-bottom:1px solid var(--line)}
+.soz .n{font-family:var(--disp);font-style:italic;font-size:44px;line-height:.9;color:var(--sirma);font-weight:300}
+.soz h3{font-size:25px;font-weight:420}
+.soz p{grid-column:2;margin:6px 0 0;color:#4b3d4e;font-size:16px}
+
+/* builder */
+.fis-sec{background:var(--ink);color:var(--cream);padding:64px 0 72px;margin-top:44px;border-radius:28px 28px 0 0}
+.fis-sec .eyebrow{color:var(--sirma-a)}
+.fis-sec h2 em{color:var(--sirma-a)}
+.fis-sec .lead{color:rgba(252,248,241,.75);max-width:44ch;margin:16px 0 0}
+.grid{display:grid;gap:28px;margin-top:26px}
+.len{position:sticky;top:0;z-index:5;background:var(--ink);padding:12px 0 12px;margin:0 calc(var(--pad) * -1);padding-left:var(--pad);padding-right:var(--pad);border-bottom:1px solid rgba(252,248,241,.12)}
+.len small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(252,248,241,.6);margin-bottom:8px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:rgba(252,248,241,.08);padding:5px;border-radius:18px}
+.seg button{all:unset;box-sizing:border-box;cursor:pointer;min-height:58px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-weight:650;font-size:16px;color:rgba(252,248,241,.75);transition:background .2s,color .2s}
+.seg button span{font-size:11.5px;font-weight:450;opacity:.75}
+.seg button[aria-pressed=true]{background:var(--sirma-a);color:var(--ink)}
+.seg button:focus-visible,.row:focus-visible,.btn:focus-visible{outline:2px solid var(--sirma-a);outline-offset:2px}
+.grp{margin:26px 0 6px;font-family:var(--disp);font-style:italic;font-size:22px;color:var(--sirma-a);font-weight:340}
+.row{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:30px 1fr auto;align-items:center;gap:12px;width:100%;min-height:66px;padding:10px 0;border-bottom:1px solid rgba(252,248,241,.12);-webkit-tap-highlight-color:transparent}
+.row .ck{width:28px;height:28px;border-radius:50%;border:1.5px solid rgba(252,248,241,.45);display:grid;place-items:center;transition:all .18s}
+.row .ck svg{width:14px;height:14px;opacity:0;transform:scale(.4);transition:all .18s}
+.row[aria-pressed=true] .ck{background:var(--sirma-a);border-color:var(--sirma-a)}
+.row[aria-pressed=true] .ck svg{opacity:1;transform:none}
+.row b{display:block;font-weight:600;font-size:17px}
+.row i{display:block;font-style:normal;font-size:13.5px;color:rgba(252,248,241,.6)}
+.row .p{font-weight:600;font-size:17px;white-space:nowrap;text-align:right}
+.row .p i{font-size:12.5px}
+.row[aria-pressed=true] .p{color:var(--sirma-a)}
+
+.fis{background:var(--cream);color:var(--ink);padding:26px 22px 34px;position:relative;filter:drop-shadow(0 18px 30px rgba(0,0,0,.35));
+--z:10px;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--z)) 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--z)) 100%}
+.fis-wrap{filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
+.fis{filter:none}
+.fis .hd{text-align:center;border-bottom:1.5px dashed rgba(28,18,32,.35);padding-bottom:16px;margin-bottom:8px}
+.fis .hd img{height:38px;margin:0 auto 6px}
+.fis .hd span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6a5a6c}
+.fis ul{list-style:none;margin:0;padding:0}
+.fis li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:16px;animation:print .35s ease both}
+.fis li span:first-child small{display:block;font-size:12.5px;color:#7a6a7c}
+.fis .empty{color:#7a6a7c;text-align:center;padding:26px 0;font-style:italic;font-family:var(--disp);font-size:19px}
+@keyframes print{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.fis .tot{border-top:1.5px dashed rgba(28,18,32,.35);margin-top:8px;padding-top:14px;display:flex;justify-content:space-between;align-items:baseline}
+.fis .tot b{font-family:var(--disp);font-size:38px;font-weight:420;letter-spacing:-.02em}
+.fis .sub{display:flex;justify-content:space-between;font-size:14px;color:#6a5a6c;margin-top:2px}
+.fis .btn{width:100%;margin-top:18px}
+.fis .fine{font-size:12.5px;color:#6a5a6c;margin:12px 0 0;text-align:center}
+
+/* work */
+.isler{padding:72px 0 20px}
+.isler .head{display:flex;justify-content:space-between;align-items:end;gap:16px}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px var(--pad) 24px;margin:0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rail::-webkit-scrollbar{display:none}
+.card{flex:0 0 74vw;max-width:340px;scroll-snap-align:center;text-decoration:none}
+.card .im{border-radius:999px 999px 18px 18px;overflow:hidden;aspect-ratio:4/5.4;background:var(--plum)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.card:hover img{transform:scale(1.04)}
+.card h3{font-size:26px;margin-top:14px;font-weight:420}
+.card p{margin:4px 0 0;font-size:15px;color:#4b3d4e}
+.card p b{color:var(--bakir)}
+.hint{font-size:13px;color:#7a6a7c;white-space:nowrap}
+
+/* gelin */
+.gelin{padding-top:44px;padding-bottom:72px}
+.gelin .box{background:var(--pudra);border-radius:28px;overflow:hidden;display:grid}
+.gelin .im{aspect-ratio:1/1.05;overflow:hidden}
+.gelin .im img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.gelin .tx{padding:30px 22px 30px}
+.gelin dl{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px;margin:22px 0 24px}
+.gelin dt{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#6d4a45}
+.gelin dd{margin:2px 0 0;font-family:var(--disp);font-size:27px;font-weight:420;letter-spacing:-.01em}
+
+/* salon */
+.salon{position:relative;background:var(--ink);color:var(--cream)}
+.salon .im{aspect-ratio:3/2.3;overflow:hidden}
+.salon .im img{width:100%;height:100%;object-fit:cover}
+.salon .tx{padding:36px var(--pad) 60px;max-width:1180px;margin:0 auto}
+.salon h2 em{color:var(--sirma-a)}
+.salon p{color:rgba(252,248,241,.8);max-width:52ch}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:28px 0 0;border-top:1px solid rgba(252,248,241,.18);padding-top:22px}
+.stats b{display:block;font-family:var(--disp);font-size:44px;font-weight:340;color:var(--sirma-a);line-height:1}
+.stats span{font-size:13.5px;color:rgba(252,248,241,.7)}
+.yok{margin-top:34px;border:1px solid rgba(231,198,132,.4);border-radius:20px;padding:22px}
+.yok h3{font-size:25px;font-weight:420}
+.yok p{margin:8px 0 0;font-size:15.5px}
+
+/* team + visit */
+.ekip{padding-top:72px;padding-bottom:30px}
+.ekip ul{list-style:none;padding:0;margin:26px 0 0}
+.ekip li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:18px 0;border-top:1px solid var(--line)}
+.ekip li:last-child{border-bottom:1px solid var(--line)}
+.ekip b{font-family:var(--disp);font-size:30px;font-weight:400}
+.ekip span{text-align:right;font-size:15px;color:#4b3d4e}
+.yer{padding-top:44px;padding-bottom:80px}
+.yer .cols{display:grid;gap:30px;margin-top:26px}
+.yer address{font-style:normal;font-size:20px;line-height:1.4}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:10px 0;border-top:1px solid var(--line)}
+.hours td:last-child{text-align:right}
+.hours tr.today td{font-weight:700;color:var(--bakir)}
+.yer .cta{margin-top:22px}
+footer{background:var(--ink);color:rgba(252,248,241,.75);padding:40px 0 46px;font-size:14px}
+footer img{height:44px;margin-bottom:16px}
+footer .disc{border:1px solid rgba(231,198,132,.4);color:var(--sirma-a);border-radius:14px;padding:14px 16px;margin-top:18px;max-width:60ch}
+
+/* sticky bar (phones) */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(252,248,241,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;transform:translateY(110%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.bar.show{transform:none}
+.bar .t{flex:1;min-width:0;line-height:1.2}
+.bar .t small{display:block;font-size:12.5px;color:#6a5a6c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .t b{font-family:var(--disp);font-size:24px;font-weight:450}
+.bar .btn{min-height:50px;padding:0 20px;font-size:16px}
+
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.on{opacity:1;transform:none}
+.sep{display:block;width:100%;height:28px;margin:0}
+
+@media (min-width:860px){
+ :root{--pad:40px}
+ body{font-size:18px;padding-bottom:0}
+ .bar{display:none}
+ .hero{display:grid;grid-template-columns:1.1fr .9fr;grid-template-rows:auto 1fr;min-height:min(900px,calc(100vh - 31px));column-gap:40px;padding-right:var(--pad)}
+ .hero::after{display:none}
+ .hero .ph{position:relative;inset:auto;z-index:0;grid-column:2;grid-row:1/3;align-self:end;height:calc(100% - 36px);width:100%;border-radius:999px 999px 0 0;object-position:50% 40%}
+ .top{grid-column:1}
+ .top img{height:42px}
+ .hero-body{grid-column:1;margin:auto 0;padding-bottom:60px}
+ .hero h1{font-size:clamp(64px,7.4vw,118px)}
+ .hero p{font-size:21px}
+ .soz ol{grid-template-columns:repeat(3,1fr);gap:36px}
+ .soz li{border-bottom:1px solid var(--line);grid-template-columns:1fr;padding:26px 0}
+ .soz p{grid-column:1}
+ .soz .n{font-size:64px}
+ .fis-sec{border-radius:44px 44px 0 0;padding:100px 0 110px}
+ .grid{grid-template-columns:1.15fr .85fr;gap:70px;align-items:start}
+ .len{position:static;margin:0;padding:0 0 16px;border:0}
+ .fis-wrap{position:sticky;top:30px}
+ .rail{padding-left:max(var(--pad),calc((100vw - 1180px)/2 + var(--pad)));gap:22px}
+ .card{flex-basis:300px}
+ .hint{display:none}
+ .gelin .box{grid-template-columns:1fr 1fr}
+ .gelin .im{aspect-ratio:auto;min-height:560px}
+ .gelin .tx{padding:60px 54px;align-self:center}
+ .salon{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+ .salon .im{aspect-ratio:auto;height:100%;min-height:640px}
+ .salon .tx{padding:70px 56px}
+ .ekip li{padding:24px 0}
+ .ekip b{font-size:40px}
+ .yer .cols{grid-template-columns:1fr 1fr;gap:70px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.js .rv{opacity:1;transform:none}.js .thread path{stroke-dashoffset:0}html{scroll-behavior:auto}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="band">Konsept çalışma. Gerçek bir işletme değildir. · <a href="https://yurdakul.net.tr/">Yurdakul Studio</a></div>
+
+<header class="hero">
+  <img class="ph" src="assets/hero.webp" alt="Arkadan görünen, bal rengi balyajlı uzun dalgalı saç" width="941" height="1672" fetchpriority="high">
+  <div class="top">
+    <img src="assets/logo-light.svg?v=2" alt="Sırmahane" width="170" height="42">
+    <a class="pill" href="#fis">Fiyatlar</a>
+  </div>
+  <div class="hero-body">
+    <h1>Sürpriz saçta güzel, <em>hesapta değil.<svg class="thread" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 12 C 50 2, 90 18, 150 10 S 250 2, 298 11"/></svg></em></h1>
+    <p>Fiyatı koltuğa oturmadan yazarız. Saç uzunluğunuzu seçin, fişinizi şimdi görün.</p>
+    <div class="cta">
+      <a class="btn gold" href="#fis">Fişimi çıkar</a>
+      <a class="btn ghost" data-wa href="#">WhatsApp</a>
+    </div>
+    <div class="meta"><span id="open"></span><span>Moda, Kadıköy</span></div>
+  </div>
+</header>
+
+<main>
+<section class="soz wrap">
+  <p class="eyebrow">Üç söz</p>
+  <h2 class="rv">Koltuğa oturmadan <em>bilirsiniz.</em></h2>
+  <ol>
+    <li class="rv"><span class="n">1</span><h3>Fiyat yazılı gelir.</h3><p>Saç uzunluğunuza göre fiyat bu sayfada yazıyor. Koltukta değişmez; fişte ne varsa kasada o var.</p></li>
+    <li class="rv"><span class="n">2</span><h3>Renk önce konuşulur.</h3><p>Boya ve balyajdan önce <span class="num">15</span> dakikalık renk danışmanlığı ücretsiz. İstediğiniz ton saçınızda olur mu, kaç seans sürer, önce onu söyleriz.</p></li>
+    <li class="rv"><span class="n">3</span><h3>Randevu saati sizin.</h3><p>Sizi <span class="num">10</span> dakikadan fazla bekletirsek fönünüz bizden.</p></li>
+  </ol>
+</section>
+
+<section class="fis-sec" id="fis">
+  <div class="wrap">
+    <p class="eyebrow">Fiyat listesi</p>
+    <h2 class="rv">Fişinizi <em>kendiniz kesin.</em></h2>
+    <p class="lead rv">Uzunluğu seçin, yaptırmak istediklerinize dokunun. Toplam ve süre anında yazılır; fişi WhatsApp'tan gönderin, saatinizi ayıralım.</p>
+    <div class="grid">
+      <div>
+        <div class="len"><small>Saç uzunluğunuz</small><div class="seg" id="seg" role="group" aria-label="Saç uzunluğu"></div></div>
+        <div id="menu"></div>
+      </div>
+      <div class="fis-wrap" id="fisim">
+        <div class="fis" aria-live="polite">
+          <div class="hd"><img src="assets/logo.svg?v=2" alt="Sırmahane" width="150" height="38"><span id="fis-len"></span></div>
+          <ul id="lines"></ul>
+          <div class="tot"><span>Toplam</span><b class="num" id="total">0 TL</b></div>
+          <div class="sub"><span>Koltukta geçecek süre</span><span id="dur">-</span></div>
+          <div class="sub"><span>KDV</span><span>dahil</span></div>
+          <a class="btn wa" data-wa="fis" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.500Z"/></svg>Bu fişle randevu iste</a>
+          <p class="fine">Bu fiş salonda da geçerlidir.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="isler">
+  <div class="wrap head"><div><p class="eyebrow">Salondan</p><h2 class="rv">Elimizden <em>çıkanlar.</em></h2></div><span class="hint">kaydırın →</span></div>
+  <div class="rail" id="rail">
+    <a class="card" href="#fis" data-pick="balyaj"><div class="im"><img loading="lazy" src="assets/balyaj.webp" alt="Fırçayla serbest el balyaj uygulaması" width="1000" height="1250"></div><h3>Balyaj</h3><p><b class="num" data-from="balyaj"></b> · tonlama, bakım ve fön dahil</p></a>
+    <a class="card" href="#fis" data-pick="kesim"><div class="im"><img loading="lazy" src="assets/kesim.webp" alt="Bakır rengi küt kesim, ense çizgisi makasla bitiriliyor" width="1000" height="1250"></div><h3>Kesim</h3><p><b class="num" data-from="kesim"></b> · yıkama ve fön dahil</p></a>
+    <a class="card" href="#fis" data-pick="fon"><div class="im"><img loading="lazy" src="assets/fon.webp" alt="Yuvarlak fırçayla fön çekilen kestane rengi saç" width="1000" height="1250"></div><h3>Fön</h3><p><b class="num" data-from="fon"></b> · <span data-min="fon"></span></p></a>
+    <a class="card" href="#fis" data-pick="topuz"><div class="im"><img loading="lazy" src="assets/topuz.webp" alt="İnci tokalı alçak topuz, arkadan" width="1000" height="1250"></div><h3>Topuz</h3><p><b class="num" data-from="topuz"></b> · tokalar bizden</p></a>
+    <a class="card" href="#fis" data-pick="manikur"><div class="im"><img loading="lazy" src="assets/manikur.webp" alt="Sütlü nude kalıcı oje, son kat sürülüyor" width="1000" height="1250"></div><h3>Manikür</h3><p><b class="num" data-from="manikur"></b> · <span data-min="manikur"></span></p></a>
+  </div>
+</section>
+
+<section class="gelin wrap">
+  <div class="box rv">
+    <div class="im"><img loading="lazy" src="assets/topuz.webp" alt="Gelin topuzu, inci tokalarla" width="1000" height="1250"></div>
+    <div class="tx">
+      <p class="eyebrow">Gelin</p>
+      <h2>O sabah tek işiniz <em>oturmak.</em></h2>
+      <dl>
+        <div><dt>Saç ve makyaj</dt><dd class="num" data-price="gelin"></dd></div>
+        <div><dt>Prova</dt><dd>Dahil</dd></div>
+        <div><dt>Düğün sabahı</dt><dd class="num">3 saat</dd></div>
+        <div><dt>Kapora</dt><dd class="num">%20</dd></div>
+      </dl>
+      <a class="btn ink" data-wa="gelin" href="#">Düğün tarihini yaz</a>
+    </div>
+  </div>
+</section>
+
+<section class="salon">
+  <div class="im"><img loading="lazy" src="assets/salon.webp" alt="Sırmahane'nin içi: pirinç çerçeveli yuvarlak aynalar, mürdüm kadife koltuklar" width="1500" height="1000"></div>
+  <div class="tx">
+    <p class="eyebrow" style="color:var(--sirma-a)">Salon</p>
+    <h2 class="rv">Moda'da, <em><span class="num">2014</span>'ten beri.</em></h2>
+    <p class="rv">Sırma, altın tel demek; saçı ışıkta tel tel parlatma işine de öyle bakıyoruz. Aynı ekip, aynı koltuklar; kimin elinden çıktığını bilirsiniz.</p>
+    <div class="stats rv"><div><b class="num">6</b><span>koltuk</span></div><div><b class="num">7</b><span>kişilik ekip</span></div><div><b class="num">48</b><span>saat önce alerji testi</span></div></div>
+    <div class="yok rv"><h3>Burası bir salon.</h3><p>İğne, dolgu, botoks, lazer yok; onlar hekimin işi. Biz saç, tırnak, kaş, kirpik ve makyaj yaparız, onu da iyi yaparız.</p></div>
+  </div>
+</section>
+
+<section class="ekip wrap">
+  <p class="eyebrow">Ekip</p>
+  <h2 class="rv">Kim yapacak, <em>baştan belli.</em></h2>
+  <ul>
+    <li class="rv"><b>Nesrin</b><span>Kurucu · renk ve balyaj</span></li>
+    <li class="rv"><b>Defne</b><span>Kesim · fön</span></li>
+    <li class="rv"><b>İpek</b><span>Gelin saçı · makyaj</span></li>
+    <li class="rv"><b>Ceren</b><span>Manikür · kaş · kirpik</span></li>
+  </ul>
+</section>
+
+<section class="yer wrap" id="yer">
+  <p class="eyebrow">Yer ve saat</p>
+  <h2 class="rv">Bekleriz.</h2>
+  <div class="cols">
+    <div>
+      <address>Caferağa Mah. Sırma Sok. No: 9<br>Kadıköy / İstanbul</address>
+      <p class="num" style="margin:14px 0 0;color:#4b3d4e">+90 000 000 00 00</p>
+      <div class="cta"><a class="btn wa" data-wa href="#">WhatsApp'tan yazın</a><a class="btn ink" href="#fis">Fişimi çıkar</a></div>
+    </div>
+    <table class="hours num" id="hours"><tbody>
+      <tr data-d="1"><td>Pazartesi</td><td>Kapalı</td></tr>
+      <tr data-d="2"><td>Salı</td><td>09:30 - 20:00</td></tr>
+      <tr data-d="3"><td>Çarşamba</td><td>09:30 - 20:00</td></tr>
+      <tr data-d="4"><td>Perşembe</td><td>09:30 - 20:00</td></tr>
+      <tr data-d="5"><td>Cuma</td><td>09:30 - 20:00</td></tr>
+      <tr data-d="6"><td>Cumartesi</td><td>09:30 - 20:00</td></tr>
+      <tr data-d="0"><td>Pazar</td><td>10:00 - 18:00</td></tr>
+    </tbody></table>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <img src="assets/logo-light.svg?v=2" alt="Sırmahane" width="180" height="44">
+  <div>Sırmahane Saç & Güzellik · Moda, Kadıköy</div>
+  <div class="disc">Konsept çalışma. Gerçek bir işletme değildir. İsim, adres, telefon, fiyatlar ve ekip bu çalışma için uydurulmuştur; görseller yapay zekâ ile üretilmiştir. Tasarım ve yapım: <a href="https://yurdakul.net.tr/">Yurdakul Studio</a>.</div>
+</div></footer>
+
+<div class="bar" id="bar">
+  <div class="t"><small id="bar-s">Fiyatı şimdi görün</small><b class="num" id="bar-t">Fişinizi kesin</b></div>
+  <a class="btn ink" id="bar-b" href="#fis">Fiyatlar</a>
+</div>
+
+<script src="data.js?v=2"></script>
+<script>
+(function(){
+var D=window.SIRMA,WA='900000000001',len=1,sel={};
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+function tl(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' TL'}
+function dur(m){var h=Math.floor(m/60),r=m%60;return (h?h+' sa ':'')+(r?r+' dk':'')||'-'}
+function price(s){return s.prices.length>1?s.prices[len]:s.prices[0]}
+function wa(text){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(text)}
+// length selector
+var seg=$('#seg');
+D.lengths.forEach(function(l,i){var b=document.createElement('button');b.type='button';b.innerHTML=l.name+'<span>'+l.hint+'</span>';b.setAttribute('aria-pressed',i===len);b.onclick=function(){len=i;$$('button',seg).forEach(function(x,j){x.setAttribute('aria-pressed',j===i)});paint()};seg.appendChild(b)});
+// menu
+var menu=$('#menu'),g='';
+D.menu.forEach(function(s){
+  if(s.group!==g){g=s.group;var h=document.createElement('div');h.className='grp';h.textContent=g;menu.appendChild(h)}
+  var b=document.createElement('button');b.type='button';b.className='row';b.dataset.id=s.id;b.setAttribute('aria-pressed','false');
+  b.innerHTML='<span class="ck"><svg viewBox="0 0 16 16" fill="none" stroke="#1c1220" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg></span><span><b>'+s.name+'</b><i>'+[dur(s.min),s.note].filter(Boolean).join(' · ')+'</i></span><span class="p num"></span>';
+  b.onclick=function(){sel[s.id]=!sel[s.id];paint()};menu.appendChild(b)});
+function paint(){
+  var L=D.lengths[len],tot=0,min=0,n=0,lines=[],msg=[];
+  D.menu.forEach(function(s){
+    var r=$('.row[data-id="'+s.id+'"]');$('.p',r).innerHTML=tl(price(s))+(s.prices.length>1?'':'');
+    r.setAttribute('aria-pressed',!!sel[s.id]);
+    if(sel[s.id]){n++;tot+=price(s);min+=s.min;lines.push('<li><span>'+s.name+(s.note?'<small>'+s.note+'</small>':'')+'</span><span class="num">'+tl(price(s))+'</span></li>');msg.push('- '+s.name+': '+tl(price(s)))}
+  });
+  $('#fis-len').textContent=L.name+' saç · '+L.hint;
+  $('#lines').innerHTML=n?lines.join(''):'<div class="empty">Listeden bir işleme dokunun,<br>fişiniz burada yazılsın.</div>';
+  $('#total').textContent=tl(tot);$('#dur').textContent=n?dur(min):'-';
+  var text=n?('Merhaba Sırmahane, şu fişle randevu almak istiyorum ('+L.name.toLowerCase()+' saç):\n'+msg.join('\n')+'\nToplam: '+tl(tot)+' · '+dur(min)+'\nUygun gün ve saat: '):'Merhaba Sırmahane, randevu almak istiyorum.';
+  $$('[data-wa]').forEach(function(a){a.href=wa(a.dataset.wa==='gelin'?'Merhaba Sırmahane, gelin saçı ve makyajı için yazıyorum. Düğün tarihim: ':text);a.target='_blank';a.rel='noopener'});
+  $('#bar-s').textContent=n?(n+' işlem · '+dur(min)+' · '+L.name.toLowerCase()+' saç'):'Fiyatı şimdi görün';
+  $('#bar-t').textContent=n?tl(tot):'Fişinizi kesin';
+  var bb=$('#bar-b');bb.textContent=n?'Fişi gör':'Fiyatlar';bb.href=n?'#fisim':'#fis';bb.className='btn '+(n?'wa':'ink');
+  $$('[data-from]').forEach(function(e){var s=by(e.dataset.from);e.textContent=tl(s.prices[0])+(s.prices.length>1?"'den":'')});
+}
+function by(id){return D.menu.filter(function(s){return s.id===id})[0]}
+$$('[data-price]').forEach(function(e){e.textContent=tl(by(e.dataset.price).prices[0])});
+$$('[data-min]').forEach(function(e){e.textContent=dur(by(e.dataset.min).min).replace('dk','dakika').replace('sa','saat')});
+$$('[data-pick]').forEach(function(a){a.addEventListener('click',function(){sel[a.dataset.pick]=true;paint()})});
+paint();
+// open now (Europe/Istanbul)
+try{
+  var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Istanbul',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()),o={};
+  p.forEach(function(x){o[x.type]=x.value});
+  var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday),t=(+o.hour)+(+o.minute)/60;
+  var H={0:[10,18],2:[9.5,20],3:[9.5,20],4:[9.5,20],5:[9.5,20],6:[9.5,20]},h=H[d],on=h&&t>=h[0]&&t<h[1];
+  var nx=on?('Şu an açık · '+(d===0?'18:00':'20:00')+"'e kadar"):('Şu an kapalı · '+(h&&t<h[0]?('bugün '+(d===0?'10:00':'09:30')):(d===0?'salı 09:30':d===6?'pazar 10:00':d===1?'salı 09:30':'yarın 09:30'))+"'da açılır");
+  $('#open').innerHTML='<i class="dot'+(on?'':' off')+'"></i>'+nx;
+  var tr=$('#hours tr[data-d="'+d+'"]');if(tr)tr.className='today';
+}catch(e){}
+// reveal + thread + bar
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+$$('.rv,.thread').forEach(function(e){io.observe(e)});
+setTimeout(function(){$$('.rv,.thread').forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add('on')})},60);
+var bar=$('#bar'),hero=$('.hero');
+function onS(){var show=scrollY>hero.offsetHeight*.6&&(innerHeight+scrollY)<document.body.offsetHeight-120;bar.classList.toggle('show',show)}
+addEventListener('scroll',onS,{passive:true});onS();
+if(matchMedia('(max-width:859px)').matches)document.documentElement.style.setProperty('--bar','72px');
+})();
+</script>
+</body>
+</html>

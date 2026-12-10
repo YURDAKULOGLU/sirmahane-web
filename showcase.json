@@ -1,0 +1,15 @@
+{
+  "name": "Sırmahane Saç & Güzellik",
+  "role": {
+    "tr": "Konsept çalışma · web sitesi, Reels, reklam seti",
+    "en": "Concept work · website, Reels, ad set"
+  },
+  "detail": {
+    "tr": "Moda'da uydurma bir kuaför ve güzellik salonu için baştan sona kurulan marka: isim, logo, saç uzunluğuna göre yazılan fiyat listesi, ziyaretçinin kendi kestiği fiş ve o fişle WhatsApp'ta hazır gelen randevu mesajı.",
+    "en": "A brand built end to end for an invented hair and beauty salon in Moda, Istanbul: name, logo, a price list written by hair length, a bill the visitor builds herself, and a booking message that arrives in WhatsApp with that bill."
+  },
+  "shot": "showcase/shot.webp",
+  "logo": "showcase/logo.svg",
+  "plate": "dark",
+  "accent": "#c9973f"
+}
